@@ -109,6 +109,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Acall Public Api Overlay](https://apis.io/overlays/acall/acall-public-api-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Acall API Rules](https://apis.io/rules/acall/acall-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -129,6 +135,12 @@ Published request limits.
 
 - [Acall Rate Limits](https://apis.io/rate-limits/acall/acall-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Acall Finops](https://apis.io/finops/acall/acall-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -148,18 +160,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.5** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 53.1 |
-| Contract governance | 4.5 |
-| Operational transparency | 52.6 |
+| Contract governance | 18.2 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 37.5 |
-| Access clarity | 46.1 |
+| Access clarity | 74.5 |
 
-**Agent readiness 28.6** — agent-ready
+**Agent readiness 28.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,8 +196,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/acall/](https://apis.io/providers/acall/).
 
