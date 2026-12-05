@@ -1,0 +1,47 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.workstyleos.com/pricing/
+sources:
+- https://www.workstyleos.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: negotiated
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: false
+note: No numeric price is published on the pricing page; Japanese pricing page for Acall workplace product;
+  no numeric prices shown, quote-based with an estimate calculator. Free trial mentioned.
+plan_count: 2
+plans:
+- name: 月額費用
+  price_text: 会議室数に合わせて お見積り
+  period: month
+- name: 初期費用
+  price_text: 機器類・導入サポート(オプション)
+  period: one-time
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models: []
+  units: []
+  plans:
+  - name: 月額費用
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: 初期費用
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - one-time
